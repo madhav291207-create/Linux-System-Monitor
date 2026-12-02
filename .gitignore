@@ -1,0 +1,7 @@
+backups/
+*.backup
+logs/*.log
+reports/*.csv
+*.swp
+*.tmp
+.DS_Store
