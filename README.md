@@ -112,9 +112,11 @@ The project demonstrates:
 
 ## Author
 
-**Madhav**
+**Developed by:**
+- Madhav
+- Vansh Nagar
 
-GitHub: [madhav291207-create](https://github.com/madhav291207-create)
+**GitHub:** [madhav291207-create](https://github.com/madhav291207-create)
 
 ## License
 
