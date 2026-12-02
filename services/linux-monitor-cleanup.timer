@@ -1,0 +1,12 @@
+
+[Unit]
+Description=Periodic Linux Monitor Cgroup Cleanup
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=30s
+AccuracySec=5s
+Unit=linux-monitor-cleanup.service
+
+[Install]
+WantedBy=timers.target

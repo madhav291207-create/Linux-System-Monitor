@@ -1,0 +1,18 @@
+
+[Unit]
+Description=Linux System Monitoring and CPU Control Service
+After=multi-user.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/madhav/Linux_System_Monitor
+ExecStart=/usr/bin/bash /home/madhav/Linux_System_Monitor/modules/auto_monitor.sh
+
+Restart=on-failure
+RestartSec=5
+
+StandardOutput=append:/home/madhav/Linux_System_Monitor/logs/service.log
+StandardError=append:/home/madhav/Linux_System_Monitor/logs/service.log
+
+[Install]
+WantedBy=multi-user.target

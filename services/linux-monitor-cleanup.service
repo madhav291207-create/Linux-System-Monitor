@@ -1,0 +1,7 @@
+[Unit]
+Description=Linux System Monitor Cgroup Cleanup
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /usr/local/sbin/linux-monitor-cgroup-cleanup
