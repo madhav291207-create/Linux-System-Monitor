@@ -113,7 +113,7 @@ The project demonstrates:
 ## Author
 
 **Developed by:**
-- Madhav
+- Madhav Bhardwaj
 - Vansh Nagar
 
 **GitHub:** [madhav291207-create](https://github.com/madhav291207-create)
